@@ -24,3 +24,6 @@ end
 * Start DCS
 * Go into ```Settings -> Controls``` (that is all you need to do, the file has now been created)
 * Go to ```C:\Users\<username>\Saved Games\DCS\Logs``` and you will find ```iCommands.txt```.
+* Copy ```iCommands.txt``` to the ```dcs-insight``` client folder and replace old file.
+
+These commands do not change often so this shouldn't be necessary but if you are unsure then do it and you can compare the files.
