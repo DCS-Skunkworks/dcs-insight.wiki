@@ -1,4 +1,4 @@
-## LuaConsole
+## Lua Console
 Lua Console is disabled by default.
 
 To enable it open file ```ServerSettings.lua``` and set ```ServerSettings.EnableLuaConsole = true.```
